@@ -1,0 +1,2 @@
+# daimaku
+study for myself
